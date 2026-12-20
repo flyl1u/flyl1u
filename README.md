@@ -16,7 +16,6 @@
 
 - **[fly-island](https://github.com/flyl1u/fly-island)** - A lightweight "Dynamic Island" for PCs that integrates notifications, clipboard history, quick translation, agent status, media controls, and to-do lists.
 - **[fly-brief](https://github.com/flyl1u/fly-brief)** - Transforms brand collaboration briefs into concise, visual HTML pages, making requirements easy to understand.
-- **[fly-becoming](https://github.com/flyl1u/fly-becoming)** - Reflections on life and the times, along with notes about my products, content, and growth.
 - **[fly-favicon](https://github.com/flyl1u/fly-favicon)** - A Codex skill for designing SVG favicons, with an interactive preview to compare different styles.
 - **[CodexPulse](https://github.com/flyl1u/CodexPulse)** - Event-driven item ranking for Codex, running locally after each conversation turn, without the need for additional model calls.
 
